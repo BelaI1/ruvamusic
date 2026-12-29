@@ -6,8 +6,9 @@ its first public release; versions before v0.28.0 were private test
 builds.
 
 ## v0.28.2 — 2026-12-29
-- Removed third-party service names from the app and docs; the lyrics
-  web-search button is now generic.
+- The lyrics screen now has a "Search lyrics on web" button that opens
+  a web search for the current song in the browser.
+- Overlay pages keep their fully opaque themed backgrounds.
 
 ## v0.28.1 — 2026-12-29
 - Overlay pages (Now Playing, lyrics, effects, sheets, sub-pages) now

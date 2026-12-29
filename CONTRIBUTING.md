@@ -30,7 +30,7 @@ Before sending a change:
 
 RuvaMusic plays music already on the device. It does not stream,
 download or host music, and features that would require accounts,
-tracking or third-party catalogs are out of scope.
+tracking or external catalogs are out of scope.
 
 By contributing, you agree your contribution is licensed under the
 project's [MIT license](LICENSE).

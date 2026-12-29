@@ -202,7 +202,5 @@ See [CHANGELOG.md](CHANGELOG.md). Contributions are welcome — see
 
 MIT © BelaI1. See [LICENSE](LICENSE).
 
-RuvaMusic is an independent project, not affiliated with any music
-streaming or lyrics service, and contains no third-party music, artwork or
-branding; the bundled demo tracks and covers are synthesized in
-`tools/gen_assets.py`.
+RuvaMusic is an independent project. The bundled demo tracks and covers
+are synthesized in `tools/gen_assets.py`.
