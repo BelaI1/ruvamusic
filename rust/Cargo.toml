@@ -1,0 +1,17 @@
+[package]
+name = "rustmusic-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Rust core for RuvaMusic: player state, playlist logic, waveform, accent color and time formatting."
+
+[lib]
+name = "rustmusic_core"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

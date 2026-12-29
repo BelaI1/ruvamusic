@@ -1,0 +1,13 @@
+build/
+dist/
+rust/target/
+*.keystore
+.*-password
+.sign-pass.*
+*.apk
+*.idsig
+build*.log
+app/src/main/res/raw/*.ogg
+app/src/main/assets/covers/*.png
+app/src/main/res/mipmap-*/ic_launcher*.png
+app/src/main/res/drawable/ic_launcher_foreground.png

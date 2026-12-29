@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RuvaMusic</string>
+    <string name="widget_name">RuvaMusic player</string>
+    <string name="widget_desc">Controls and Made for You mixes; resize it taller to see your mixes</string>
+    <string name="auto_daily_mix">Your Daily Mix</string>
+    <string name="auto_favorites">Favorites</string>
+    <string name="auto_pinned">Pinned</string>
+    <string name="auto_most_played">Most played</string>
+    <string name="auto_recent">Recently played</string>
+    <string name="auto_all_songs">All songs</string>
+    <string name="auto_playlists">Playlists</string>
+    <string name="auto_folders">Folders</string>
+    <string name="auto_folders_count">%1$d folders</string>
+    <string name="auto_playlists_count">%1$d playlists</string>
+    <string name="auto_play_folder">Play folder</string>
+    <string name="auto_pinned_count">%1$d pinned items</string>
+    <string name="auto_kind_playlist">Playlist</string>
+    <string name="auto_kind_album">Album</string>
+    <string name="auto_kind_artist">Artist</string>
+    <string name="auto_kind_folder">Folder</string>
+    <string name="auto_up_next">Up Next</string>
+    <string name="auto_songs_count">%1$d songs</string>
+    <string name="auto_favorite">Add to favorites</string>
+    <string name="auto_unfavorite">Remove from favorites</string>
+</resources>
